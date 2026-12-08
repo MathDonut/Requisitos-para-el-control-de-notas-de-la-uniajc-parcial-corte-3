@@ -1,0 +1,27 @@
+----------------------------------------------------------------|
+Identificador|            |Historia de Usuario   |             |Prioridad
+----------------------------------------------------------------|
+HU-01        |            |Registrar estudiante  |              |Alta
+             |            |sin duplicar TI/CC y  |              |
+             |            |con codigo de lista   |              |
+----------------------------------------------------------------|
+HU-02        |            |Validar notas de los  |              |Alta
+             |            |tres cortes entre     |              |
+             |            |0.0 y 5.0             |              |
+----------------------------------------------------------------|
+HU-03        |            |Calcular promedio     |              |Alta
+             |            |(30%, 30%, 40%) y     |              |
+             |            |estado APROBADO o     |              |
+             |            |REPROBADO             |              |
+----------------------------------------------------------------|
+HU-04        |            |Mostrar listado y     |              |Media
+             |            |consultar por TI o    |              |
+             |            |Cedula                |              |
+----------------------------------------------------------------|
+HU-05        |            |Mostrar reportes y    |              |Media
+             |            |generar respaldo TXT  |              |
+----------------------------------------------------------------|
+HU-06        |            |Cargar datos previos  |              |Alta
+             |            |al iniciar y controlar|              |
+             |            |limite de 100 cupos  |              |
+----------------------------------------------------------------|
